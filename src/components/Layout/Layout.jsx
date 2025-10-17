@@ -70,6 +70,7 @@ const Layout = ({ children }) => {
   }, [reduxTheme?.theme, setNextTheme, dispatch]);
 
   const ShowBottomNavigation = () => {
+    return true;
     if (isHomePage || isProviderPage || isServicePage || isProfilePage) {
       return true;
     }
